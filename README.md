@@ -1,20 +1,25 @@
-<img align="left" src="https://raw.githubusercontent.com/WirtualRC/WirtualRC/refs/heads/master/assets/ratatui-spin-dark.gif#gh-dark-mode-only">
-<img align="left" src="https://raw.githubusercontent.com/WirtualRC/WirtualRC/refs/heads/master/assets/ratatui-spin-light.gif#gh-light-mode-only">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ratatui-spin-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="assets/ratatui-spin-light.gif">
+  <img align="left" width="310" alt="ratatui spinner" src="assets/ratatui-spin-dark.gif">
+</picture>
 
 ### Hi there 👋
 
 👾 I'm **Roman**.
 
-🦀 Currently I'm a student at the BMSTU kaluga branch.
+📚 Currently I'm a student at the BMSTU kaluga branch.
 
+📫 Reach me on 
+<a href="https://t.me/WirtualRC">Telegram</a> •
 <a href="https://discord.com/users/673853331453640704">Discord</a> •
-<a href="https://t.me/WirtualRC">Telegram</a> • 
-<a href="mailto:natrobrom@gmail.com">Send email</a>
+<a href="mailto:natrobrom@gmail.com">natrobrom@gmail.com</a>
 
-<br>
-<br>
-<br>
-<br>
+🔭 I’m currently working on ... finishing the university
+
+🌱 I’m currently learning: `.py`, `.js`, `.jsx`, `.sql`, `.css`, `.html`, `.ai`
+
+👯 I’m looking to collaborate on ... something.
 <!--
 **WirtualRC/WirtualRC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
