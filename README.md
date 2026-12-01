@@ -6,7 +6,7 @@
 
 ### Hi there 👋
 
-👾 I'm **Roman**.
+👾 My name is **Roman**.
 
 📚 Currently I'm a student at the BMSTU kaluga branch.
 
